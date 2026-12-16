@@ -1,0 +1,41 @@
+# Python virtual environment
+.venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Testing and coverage
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Environment variables and credentials
+.env
+.env.*
+!.env.example
+
+# IDE configuration
+.vscode/
+.idea/
+
+# Input data
+data/
+
+# Generated outputs
+outputs/
+
+# Confidential datasets
+*.parquet
+
+# Confidential case study document
+CaseStudy_DataEngineering.pdf
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
